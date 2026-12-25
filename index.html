@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sidepro: your notes, clipboard and focus timer at the side of your Mac</title>
+<meta name="description" content="Notes, calendar, clipboard history, screenshots and a focus timer in one panel at the edge of your Mac screen. Right beside you, never in your way.">
+<meta property="og:title" content="Sidepro for Mac">
+<meta property="og:description" content="Stay in your work. Everything else waits at your side.">
+<meta property="og:url" content="https://aditwinas.github.io/sidepro/">
+<meta name="theme-color" content="#f0eedd">
+<link rel="icon" href="ikon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="panel.js" defer></script>
+<script src="stage.js" defer></script>
+<script src="hero.js" defer></script>
+<script src="script.js" defer></script>
+<script src="tour.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#how">Skip to content</a>
+<header class="hero">
+  <svg class="frame" aria-hidden="true"><path/></svg>
+  <div class="top">
+    <a class="logo" href="#">Sidepro</a>
+    <nav class="nav" aria-label="Main"><a href="#how">How it works</a><a href="#features" class="keep">Features</a><a href="#privacy">Privacy</a><a href="#download" class="keep solid">Download</a></nav>
+  </div>
+  <div class="mess">
+    <p>Ideas, notes, files, deadlines. All over the place.</p>
+    <button type="button" id="tidy">Click to tidy this up</button>
+  </div>
+  <div class="hero-body">
+    <h1>Stay in your work. Everything else waits at your side.</h1>
+    <p class="lead">Every time you go looking for a note, a link or a screenshot, you lose your place. Sidepro keeps them in one panel at the edge of your screen: right there when you need it, out of your way when you don’t.</p>
+    <div class="cta"><a class="btn solid" href="#download">Download for Mac</a><button class="btn" type="button" data-open="general">Try it right here</button></div>
+  </div>
+  <div class="desk" aria-hidden="true">
+    <svg class="desk-shape"></svg>
+    <div class="desk-tabs"><span data-icon="clipboard"></span><span data-icon="calendar"></span><span data-icon="screenshots"></span><span data-icon="focus"></span></div>
+    <div class="bits">
+      <div class="bit b-idea">Idea: a smaller gift box</div>
+      <div class="bit b-file"><svg viewBox="0 0 30 36"><path d="M3 2h16l8 8v24H3zM19 2v8h8M8 18h14M8 23h14M8 28h9"/></svg><span>budget-2.xlsx</span></div>
+      <div class="bit b-chat">Where did you put that link?</div>
+      <div class="bit b-cal"><b>Friday</b><strong>15:00</strong><span>Vendor call</span></div>
+      <div class="bit b-list"><b>Today</b><span class="done">Coffee</span><span>Send report</span><span>Pay invoice</span></div>
+      <div class="bit b-shot"><i></i><img src="gambar/chart.webp" alt="" width="480" height="300"></div>
+      <div class="bit b-map"><img src="gambar/map.webp" alt="" width="480" height="300"></div>
+      <div class="bit b-time"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="35"/><path class="h" d="M40 40V5A35 35 0 1 1 5 40z"/><circle cx="40" cy="40" r="25"/></svg><strong>18:42</strong></div>
+      <div class="bit b-link">maps.app/ venue</div>
+      <div class="bit b-clip">BRS 0048 2217</div>
+      <div class="bit b-call">Call Mum back!</div>
+    </div>
+  </div>
+</header>
+<main>
+<section class="steps" id="how" aria-labelledby="h-how"><div class="steps-pin"><div class="steps-card">
+  <div class="steps-side"><h2 id="h-how">Find it, use it, get back to work</h2>
+    <div class="tip"><div class="tip-row"><p id="tip-text" aria-live="polite">Prefer the keyboard? Press ⌃⌥N in any app to open the panel. You can change the shortcut.</p><button class="icon-btn" id="tip-close" type="button" aria-label="Close tip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+    <div class="tip-foot"><button class="icon-btn" id="tip-next" type="button" aria-label="Next tip" title="Next tip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8.3 8.3 0 0 1 15-2.5M19.5 3v5h-5M20 14a8.3 8.3 0 0 1-15 2.5M4.5 21v-5h5"/></svg></button></div></div></div>
+  <div class="steps-main"><div class="steps-view" role="group" aria-label="Five steps"><ol class="track">
+    <li class="step"><p class="n">Step 1 of 5</p><h3>Push your cursor to the edge</h3><p class="d">The panel slides in over the app you’re using. You don’t have to move a single window.</p><svg class="art" viewBox="0 0 280 270" aria-hidden="true"><rect class="p" x="34" y="72" width="212" height="146" rx="10"/><clipPath id="sc677"><rect x="43" y="81" width="194" height="128" rx="3"/></clipPath><g clip-path="url(#sc677)"><path class="k" d="M43 81h194v128H43z"/><path class="p" transform="translate(70 102) scale(1)" d="M0 20q-10 0-10-8t10-8q3-11 15-10t14 11q14-3 17 8t-9 7z"/><path class="p" transform="translate(150 92) scale(0.7)" d="M0 20q-10 0-10-8t10-8q3-11 15-10t14 11q14-3 17 8t-9 7z"/><path class="p" d="M43 178q34-34 72-8t70-14 60 20v40H43z"/><path class="p" d="M43 194q50-22 98-2t96-10v30H43z"/><g class="mv m-panel"><path class="p" d="M184 87h60v116h-60q-6 0-6-6V93q0-6 6-6z"/><path class="p" d="M178 104h-8q-5 0-5 5v14q0 5 5 5h8M178 134h-8q-5 0-5 5v24q0 5 5 5h8"/><path class="h" d="M187 113h34v9h-34z"/><path d="M187 101h22M187 118h40M187 130h40M187 142h26M187 160h40M187 172h32"/></g></g><rect x="43" y="81" width="194" height="128" rx="3"/><path class="p" d="M18 236h244l-14-18H32zM18 236q0 9 9 9h226q9 0 9-9zM114 236q2 5 7 5h38q5 0 7-5"/><path class="mv m-cur1 p" d="M236 132l0 34 8-7 6 13 7-3-6-13 11-1z"/><path d="M4 252h272"/></svg></li>
+    <li class="step"><p class="n">Step 2 of 5</p><h3>Write it down</h3><p class="d">A new note is ready for you. Make it bold, tick it off or highlight it. It saves itself.</p><svg class="art" viewBox="0 0 280 270" aria-hidden="true"><g transform="rotate(-6 130 160)"><path class="p" d="M58 74h136v168H58z"/></g><path class="p" d="M66 66h140v186H66z"/><path class="p" d="M66 66h140v26H66z"/><path d="M82 79h54"/><path class="h mv m-hl" d="M81 118l78-3 1 15-78 3z"/><path d="M82 112h104M82 125h78M82 146h104M82 159h88"/><path class="p" d="M82 180h11v11H82zM82 202h11v11H82zM82 224h11v11H82z"/><path d="M84 185l3 4 7-10M102 186h70M102 208h84M102 230h46"/><g class="mv m-pen"><g transform="translate(160 122) rotate(-38)"><path class="p" d="M0 0l16-9v18z"/><path class="h" d="M0 0l9-5v10z"/><path d="M0 0l16-9v18z"/><path class="p" d="M16-12h16v24H16z"/><path class="p" d="M32-15h66v30H32z"/><path class="k" d="M98-15h20q7 0 7 7V8q0 7-7 7H98z"/><path d="M42-4h42"/></g></g><path d="M4 252h272"/></svg></li>
+    <li class="step"><p class="n">Step 3 of 5</p><h3>Get back what you copied</h3><p class="d">Text, links, images and files you copy stay for a month. Click one, then paste.</p><svg class="art" viewBox="0 0 280 270" aria-hidden="true"><rect class="k" x="44" y="54" width="132" height="190" rx="11"/><path class="p" d="M56 72h108v160H56z"/><path class="p" d="M86 62V52q0-6 6-6h8q2-12 10-12t10 12h8q6 0 6 6v20H86z"/><circle cx="110" cy="47" r="3"/><path d="M68 92h70M68 104h84M68 116h52"/><path class="p" d="M68 132h84v36H68zM68 180h84v40H68z"/><path d="M76 144h40M76 156h28M76 192h56M76 204h36"/><g class="mv m-card"><rect class="p" x="122" y="112" width="124" height="82" rx="8"/><path class="k" d="M130 120h108v44H130z"/><circle class="h" cx="214" cy="135" r="8"/><path class="p" d="M130 164v-10l22-20 20 18 14-11 24 23z"/><path d="M130 178h50"/><path class="h" d="M206 171h32v15h-32z"/><path d="M206 171h32v15h-32z"/></g><path class="p mv m-cur3" d="M226 180l0 34 8-7 6 13 7-3-6-13 11-1z"/><rect class="p" x="192" y="226" width="32" height="26" rx="5"/><rect class="p" x="228" y="226" width="32" height="26" rx="5"/><path d="M212 236q-7-4-8 3t8 3M239 234l5 10 5-10" /><path d="M196 252v-3h24v3M232 252v-3h24v3"/><path d="M4 252h272"/></svg></li>
+    <li class="step"><p class="n">Step 4 of 5</p><h3>Turn the dial</h3><p class="d">Pick 15, 25 or 50 minutes. The time left becomes a thin line at the edge of your screen.</p><svg class="art" viewBox="0 0 280 270" aria-hidden="true"><path class="k" d="M66 226l-12 26h20l8-18zM170 226l12 26h-20l-8-18z"/><path class="p" d="M106 58h24v-14h-24z"/><path class="k" d="M100 34h36v11h-36z"/><circle class="p" cx="118" cy="156" r="92"/><circle class="p" cx="118" cy="156" r="84"/><circle class="mv m-arc" cx="118" cy="156" r="40" pathLength="360" stroke-dasharray="150 360" transform="rotate(-90 118 156)" style="fill:none;stroke:var(--hl);stroke-width:80;stroke-linecap:butt"/><path d="M118 78L118 90"/><path d="M126.2 78.4L125.4 85.4"/><path d="M134.2 79.7L132.8 86.6"/><path d="M142.1 81.8L139.9 88.5"/><path d="M149.7 84.7L146.9 91.1"/><path d="M157 88.5L151 98.8"/><path d="M163.8 92.9L159.7 98.6"/><path d="M170.2 98L165.5 103.2"/><path d="M176 103.8L170.8 108.5"/><path d="M181.1 110.2L175.4 114.3"/><path d="M185.5 117L175.2 123"/><path d="M189.3 124.3L182.9 127.1"/><path d="M192.2 131.9L185.5 134.1"/><path d="M194.3 139.8L187.4 141.2"/><path d="M195.6 147.8L188.6 148.6"/><path d="M196 156L184 156"/><path d="M195.6 164.2L188.6 163.4"/><path d="M194.3 172.2L187.4 170.8"/><path d="M192.2 180.1L185.5 177.9"/><path d="M189.3 187.7L182.9 184.9"/><path d="M185.5 195L175.2 189"/><path d="M181.1 201.8L175.4 197.7"/><path d="M176 208.2L170.8 203.5"/><path d="M170.2 214L165.5 208.8"/><path d="M163.8 219.1L159.7 213.4"/><path d="M157 223.5L151 213.2"/><path d="M149.7 227.3L146.9 220.9"/><path d="M142.1 230.2L139.9 223.5"/><path d="M134.2 232.3L132.8 225.4"/><path d="M126.2 233.6L125.4 226.6"/><path d="M118 234L118 222"/><path d="M109.8 233.6L110.6 226.6"/><path d="M101.8 232.3L103.2 225.4"/><path d="M93.9 230.2L96.1 223.5"/><path d="M86.3 227.3L89.1 220.9"/><path d="M79 223.5L85 213.2"/><path d="M72.2 219.1L76.3 213.4"/><path d="M65.8 214L70.5 208.8"/><path d="M60 208.2L65.2 203.5"/><path d="M54.9 201.8L60.6 197.7"/><path d="M50.5 195L60.8 189"/><path d="M46.7 187.7L53.1 184.9"/><path d="M43.8 180.1L50.5 177.9"/><path d="M41.7 172.2L48.6 170.8"/><path d="M40.4 164.2L47.4 163.4"/><path d="M40 156L52 156"/><path d="M40.4 147.8L47.4 148.6"/><path d="M41.7 139.8L48.6 141.2"/><path d="M43.8 131.9L50.5 134.1"/><path d="M46.7 124.3L53.1 127.1"/><path d="M50.5 117L60.8 123"/><path d="M54.9 110.2L60.6 114.3"/><path d="M60 103.8L65.2 108.5"/><path d="M65.8 98L70.5 103.2"/><path d="M72.2 92.9L76.3 98.6"/><path d="M79 88.5L85 98.8"/><path d="M86.3 84.7L89.1 91.1"/><path d="M93.9 81.8L96.1 88.5"/><path d="M101.8 79.7L103.2 86.6"/><path d="M109.8 78.4L110.6 85.4"/><circle class="p" cx="118" cy="156" r="48"/><g class="mv m-hand"><path d="M143 199.3L158 225.3" style="stroke-width:5"/><path d="M118 156L135 185.4"/></g><circle class="k" cx="118" cy="156" r="4"/><path class="p" d="M218 206h40v34q0 12-12 12h-16q-12 0-12-12zM258 214h6q9 0 9 10t-9 10h-6"/><path class="k" d="M218 206h40v7h-40z"/><path d="M230 196q-6-8 0-15t0-15M244 196q-6-8 0-15t0-15"/><path d="M4 252h272"/></svg></li>
+    <li class="step"><p class="n">Step 5 of 5</p><h3>Carry on</h3><p class="d">Click outside the panel and your screen is clear again. Everything waits where you left it.</p><svg class="art" viewBox="0 0 280 270" aria-hidden="true"><g transform="translate(-14 0)"><rect class="p" x="34" y="72" width="212" height="146" rx="10"/><clipPath id="sc389"><rect x="43" y="81" width="194" height="128" rx="3"/></clipPath><g clip-path="url(#sc389)"><path class="p" d="M56 95h118v84H56zM56 107h118"/><path d="M62 101h3M69 101h3M76 101h3"/><path d="M66 120h60M66 132h92M66 144h80M66 156h92M66 168h40"/><path d="M234 124v42" style="stroke-width:4"/><g class="mv m-out"><path class="p" d="M170 87h67v116h-67q-6 0-6-6V93q0-6 6-6z"/><path class="h" d="M173 113h34v9h-34z"/><path d="M173 101h22M173 118h40M173 130h40M173 142h26M173 160h40"/></g></g><rect x="43" y="81" width="194" height="128" rx="3"/><path class="p" d="M18 236h244l-14-18H32zM18 236q0 9 9 9h226q9 0 9-9zM114 236q2 5 7 5h38q5 0 7-5"/></g><path class="k" transform="translate(256 216) rotate(-34)" d="M0 0q-11 -26 0 -52q11 26 0 52z"/><path class="k" transform="translate(256 216) rotate(30)" d="M0 0q-11 -23 0 -46q11 23 0 46z"/><path class="k" transform="translate(256 216) rotate(-4)" d="M0 0q-11 -37 0 -74q11 37 0 74z"/><path class="p" d="M236 214h40l-6 38h-28z"/><path class="p" d="M233 208h46v9h-46z"/><path class="p" transform="translate(46 34) scale(0.9)" d="M0 20q-10 0-10-8t10-8q3-11 15-10t14 11q14-3 17 8t-9 7z"/><path class="p" transform="translate(168 22) scale(0.75)" d="M0 20q-10 0-10-8t10-8q3-11 15-10t14 11q14-3 17 8t-9 7z"/><path d="M4 252h272"/></svg></li>
+  </ol></div>
+    <div class="steps-foot"><div class="steps-line" aria-hidden="true"><i></i></div><div class="pager"><button class="next" id="prev" type="button" aria-label="Previous step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12H2M9 5l-7 7 7 7"/></svg></button><button class="next" id="next" type="button" aria-label="Next step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7"/></svg></button></div></div></div>
+</div></div></section>
+
+<section class="tour" id="features" aria-labelledby="h-features"><div class="tour-pin">
+  <div class="tour-view"><div class="mac" aria-hidden="true"></div><p class="left-note" aria-hidden="true"><span></span></p></div>
+  <div class="tour-text">
+    <h2 id="h-features">Right beside you while you work</h2>
+    <ul class="tour-list">
+      <li class="on"><button type="button" aria-expanded="true"><span>Notes</span> <small>During a meeting</small></button><div class="more"><div><h3>Catch the thought before it’s gone</h3><p>Dana mentions a deadline, and you write it down without leaving the call. Highlight what matters, and turn the rest into a checkbox.</p>
+        <fieldset class="pens"><legend>Pick your highlighter</legend><label title="Yellow"><input type="radio" name="pen" value="#ffe04a" aria-label="Yellow" checked><span style="--c:linear-gradient(#ffe04a,#ffe04a)"></span></label><label title="Pink"><input type="radio" name="pen" value="#ff9fc4" aria-label="Pink"><span style="--c:linear-gradient(#ff9fc4,#ff9fc4)"></span></label><label title="Green"><input type="radio" name="pen" value="#9fe58c" aria-label="Green"><span style="--c:linear-gradient(#9fe58c,#9fe58c)"></span></label><label title="Blue"><input type="radio" name="pen" value="#94d2ff" aria-label="Blue"><span style="--c:linear-gradient(#94d2ff,#94d2ff)"></span></label><label title="Orange"><input type="radio" name="pen" value="#ffc27d" aria-label="Orange"><span style="--c:linear-gradient(#ffc27d,#ffc27d)"></span></label><label title="Purple"><input type="radio" name="pen" value="#cfb6ff" aria-label="Purple"><span style="--c:linear-gradient(#cfb6ff,#cfb6ff)"></span></label></fieldset></div></div></li>
+      <li><button type="button" aria-expanded="false"><span>Calendar</span> <small>Planning the next call</small></button><div class="more"><div><h3>Type it the way you’d say it</h3><p>Omar suggests another call. Type “Vendor call Friday 15:00” and it’s an event with a reminder before the call is over.</p></div></div></li>
+      <li><button type="button" aria-expanded="false"><span>Clipboard</span> <small>Answering a customer</small></button><div class="more"><div><h3>Copy once, find it for a month</h3><p>A customer wants her tracking number and her address. Copy both, then paste each one where it belongs. Text, links, images and files all stay searchable.</p></div></div></li>
+      <li><button type="button" aria-expanded="false"><span>Screenshots</span> <small>Sharing a chart</small></button><div class="more"><div><h3>No more digging through the Desktop</h3><p>Your team needs to see this chart. Capture it, and it’s already in the panel, ready to drag into your email.</p></div></div></li>
+      <li><button type="button" aria-expanded="false"><span>Focus timer</span> <small>Writing to a deadline</small></button><div class="more"><div><h3>Your time, on the edge of your screen</h3><p>This piece is due before lunch. Start a session and the panel leaves. Only a thin ruler stays at the side, getting shorter as you write, so you always know how long you have.</p></div></div></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="try" aria-labelledby="h-try">
+  <button type="button" class="try-go" data-open="general"><span class="try-t"><span id="h-try">Try it yourself</span></span><span class="try-arrow" aria-hidden="true"><i></i><svg viewBox="0 0 40 60"><path d="M6 6l28 24L6 54"/></svg></span></button>
+  <p>The panel is already at the right edge of this page. Click, write a note, start the timer. Nothing to install.</p>
+</section>
+
+<section class="get" id="download" aria-labelledby="h-get"><svg class="frame" aria-hidden="true"><path/></svg><div class="wrap">
+  <div class="get-top"><h2 id="h-get">Give your memory and your work a tidy place</h2><div class="get-act"><a class="btn solid big" href="https://github.com/aditwinas/sidepro/releases/latest/download/Sidepro.zip">Download for Mac</a><p>Version 1.7, 1.7 MB, no account needed</p></div></div>
+  <div class="get-grid"><div><h3>What you need</h3>
+    <dl><div><dt>Mac</dt><dd>Apple silicon, M1 or newer</dd></div><div><dt>System</dt><dd>macOS 14 or newer</dd></div><div><dt>App language</dt><dd>English</dd></div></dl></div>
+  <div><h3>Opening it the first time</h3><ol class="open-steps"><li>Unzip the file and drag the app to your Applications folder.</li><li>Open it. macOS will stop it, so close the warning.</li><li>Go to System Settings, choose Privacy &amp; Security, scroll down and click Open Anyway.</li></ol>
+    <p class="why">You only do this once. macOS stops the app because Sidepro isn’t registered with Apple yet, so Apple hasn’t checked it.</p></div></div>
+  <div class="privacy crop" id="privacy"><i></i><i></i><i></i><i></i>
+    <h2>What you keep stays on your Mac</h2>
+    <ul><li><strong>No account, no server</strong>Your notes, events and clipboard history are stored on your Mac and sent nowhere.</li>
+    <li><strong>Passwords are skipped</strong>Anything your password manager marks as secret isn’t recorded. Passwords you copy from somewhere else are, and you can delete them.</li>
+    <li><strong>You can pause it</strong>Stop the clipboard history at any time, from its tab or in Settings.</li>
+    <li><strong>The files aren’t encrypted</strong>Anyone who can log in to your Mac account can open them. Turn on FileVault if your Mac travels with you.</li></ul></div>
+  <div class="faq"><h2>Questions</h2><div><details><summary>Do I lose my notes when my Mac shuts down?</summary><p>No. A note is saved half a second after you stop typing, and there is a daily backup for the last 14 days.</p></details>
+    <details><summary>Does it run on Intel Macs or Windows?</summary><p>Not yet. Sidepro only runs on Macs with Apple silicon.</p></details>
+    <details><summary>Does it connect to Google Calendar?</summary><p>Not yet. Events live in Sidepro, and reminders appear while Sidepro is running.</p></details>
+    <details><summary>How do I get a new version?</summary><p>Download it here again and replace the old app. Your notes are stored separately, so they stay.</p></details></div></div>
+  </div><footer><span>Sidepro for macOS</span><a href="#">Back to top</a></footer></section>
+</main>
+<aside class="side" id="side" aria-label="Sample Sidepro panel">
+  <div class="drawer-panel pnl"></div>
+</aside>
+<button class="handle" id="handle" type="button" aria-label="Open the sample panel" aria-controls="side" aria-expanded="false" title="Open the sample panel"><i></i></button>
+</body>
+</html>
