@@ -9,7 +9,7 @@ class Stage {
   constructor(root, { onTimer } = {}) {
     this.root = root; this.run = 0; this.seen = false;
     root.innerHTML = `<div class="lid"><div class="world">
-        <div class="mb" aria-hidden="true"><span><b>Finder</b><span>File</span><span>Edit</span><span>View</span></span><span class="mb-r"></span></div><span class="notch" aria-hidden="true"></span>
+        <div class="mb" aria-hidden="true"><span><b>Finder</b><span>File</span><span>Edit</span><span>View</span></span><svg class="mb-logo" viewBox="0 0 100 100"><path d="M23 0L77 0A23 23 0 0 1 86.754 2.171C86.145 2.507 85.52 2.845 84.88 3.186C74.08 9.014 64 13.471 64 26.5L64 39.5C64 52.529 74.08 56.986 84.88 62.814C93.377 67.346 99.307 71.267 99.943 78.615A23 23 0 0 1 77 100L23 100A23 23 0 0 1 13.246 97.829C13.855 97.493 14.48 97.155 15.12 96.814C25.92 90.986 36 86.529 36 73.5L36 60.5C36 47.471 25.92 43.014 15.12 37.186C6.623 32.654 0.693 28.733 0.057 21.385A23 23 0 0 1 23 0L77 0Z"/></svg><span class="mb-r"></span></div><span class="notch" aria-hidden="true"></span>
         <div class="wins" aria-hidden="true"></div><div class="ruler" aria-hidden="true">${TICKS}<div class="fill">${TICKS}</div></div>
         <button type="button" class="ebar" aria-label="Open or close the sample panel"></button><div class="stage-panel pnl"></div>
         <div class="marquee"></div><div class="flash"></div><div class="keys" aria-hidden="true"></div><div class="ghost" aria-hidden="true"><img src="gambar/chart.webp" alt="" width="480" height="300"></div>

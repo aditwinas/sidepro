@@ -101,3 +101,10 @@ for (const i of $$('.pens input')) i.addEventListener('change', () => document.d
 
 /* Alamat dengan #bagian: tinggi halaman baru pasti setelah semua skrip jalan, jadi lompatannya diulang tanpa geseran halus. */
 addEventListener('load', () => document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' }));
+
+/* Tab di logo besar masuk dari samping begitu bagian unduh terlihat. */
+const glass = $('.glass');
+if (!calm.matches && glass.getBoundingClientRect().top > innerHeight) {
+  glass.classList.add('wait');
+  new IntersectionObserver((all, watch) => { if (all.at(-1).isIntersecting) { glass.classList.remove('wait'); watch.disconnect(); } }, { threshold: .6 }).observe(glass);
+}
