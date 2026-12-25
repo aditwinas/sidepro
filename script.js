@@ -54,6 +54,8 @@ for (const i of $$('.pens input')) i.addEventListener('change', () => document.d
 {
   const tips = [
     'Prefer the keyboard? Press ⌃⌥N in any app to open the panel. You can change the shortcut.',
+    'Need something you copied? Press ⌃⌥V, type a word from it, then press Return to copy it again.',
+    'Press ⌘/ in the panel to see every shortcut. Click one to change it.',
     'Sudden idea? ⌃⌥M goes straight to a new note, ready to type.',
     'Drag text or a file onto the bar at the edge and let go. It becomes a note.',
     'Clicking a card in the clipboard copies it again. Then paste it with ⌘V.'
