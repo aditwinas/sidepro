@@ -50,7 +50,7 @@ svg { display: block; }
 .frame path { fill: none; stroke: var(--ink); }
 .top { position: relative; z-index: 4; display: flex; justify-content: space-between; align-items: flex-start; }
 .logo { padding: 20px 22px; }
-.logo svg, .foot-logo svg { height: 36px; width: auto; overflow: visible; } .tabs { fill: var(--hl); }
+.logo svg, .foot-logo svg { height: 36px; width: auto; overflow: visible; } /* Tab bentuk utamanya, S ruang kosongnya: kotaknya hanya selapis tipis. */ .tile { fill-opacity: .18; }
 /* Kedua tab masuk dari samping saat halaman dibuka, lalu sekali lagi saat panelnya masuk. */
 .tabs path { animation: tab-kanan .48s .25s var(--ease) backwards; } .tabs path + path { animation-name: tab-kiri; }
 .go:not(.quick) .tabs path { animation-delay: 1.5s; animation-name: tab-kanan-lagi; } .go:not(.quick) .tabs path + path { animation-name: tab-kiri-lagi; }
@@ -65,6 +65,10 @@ svg { display: block; }
 h1 { font-size: clamp(2.125rem, 4.3vw, 4rem); line-height: 1.1; letter-spacing: -.06em; }
 .lead { max-width: 33em; margin-top: 26px; font-size: 1.1875rem; }
 .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; }
+.promise { margin-top: 18px; }
+.promise a { display: inline-block; padding: 6px 0; text-decoration: none; }
+.promise strong { font-weight: 600; padding: 1px 4px; margin-left: -4px; background: var(--hl); }
+.promise a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 /* Berantakan, lalu rapi */
 .mess { display: none; position: absolute; z-index: 3; left: 50%; top: calc(min(50svh, 600px) - var(--edge)); width: min(88%, 560px); transform: translate(-50%, -50%); text-align: center; transition: opacity .25s, visibility 0s .25s; }
@@ -172,7 +176,7 @@ h1 { font-size: clamp(2.125rem, 4.3vw, 4rem); line-height: 1.1; letter-spacing: 
 .narrow .base::before { background: linear-gradient(#57575c, #333337 14%, #28282b 60%, #101011); border-radius: 5px 5px 26px 0; }
 .base::after { content: ""; position: absolute; left: 150px; right: 150px; bottom: 11px; height: 9px; background: linear-gradient(90deg, #161617 150px, transparent 0 calc(100% - 150px), #161617 0); }
 .mb { position: absolute; z-index: 1; inset: 0 0 auto; height: 28px; padding: 0 18px; display: flex; justify-content: space-between; align-items: center; color: #fff; font: 500 13px var(--ui); white-space: pre; }
-.mb-logo { height: 14px; margin: 0 18px 0 auto; fill: currentColor; }
+.mb-logo { height: 14px; margin: 0 18px 0 auto; fill: currentColor; } .mb-logo .tile { fill-opacity: .3; }
 .mb span span { font-weight: 400; margin-left: 18px; }
 .notch { position: absolute; z-index: 1; left: 50%; top: -1px; width: 150px; height: 26px; margin-left: -75px; border-radius: 0 0 10px 10px; background: #060607; } .notch::after { content: ""; position: absolute; left: 50%; top: 9px; width: 7px; height: 7px; margin-left: -3px; border-radius: 50%; background: #1c2340; }
 .narrow .notch { display: none; }
@@ -305,10 +309,12 @@ h1 { font-size: clamp(2.125rem, 4.3vw, 4rem); line-height: 1.1; letter-spacing: 
 .why { padding-top: 13px; border-top: 1px solid var(--faint); color: var(--soft); font-size: .9375rem; }
 
 /* Privasi dan pertanyaan */
-.privacy { background: var(--grain), var(--paper-deep); margin: var(--gap) 0; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: 32px 56px; padding: clamp(26px, 4.6vw, 60px); scroll-margin-top: 40px; }
+.privacy { background: var(--grain), var(--paper-deep); margin-bottom: var(--gap); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 56px; padding: clamp(26px, 4.6vw, 60px); scroll-margin-top: 40px; }
+.privacy h2 { font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.08; letter-spacing: -.06em; }
+.privacy h2 span { display: block; }
 .privacy li + li { margin-top: 18px; }
 .privacy strong { font-weight: 600; display: block; }
-.faq { display: grid; grid-template-columns: minmax(0, .5fr) minmax(0, 1fr); gap: 24px 56px; }
+.faq { margin-top: var(--gap); display: grid; grid-template-columns: minmax(0, .5fr) minmax(0, 1fr); gap: 24px 56px; }
 .faq details { border-top: 1px solid var(--ink); }
 .faq details:last-child { border-bottom: 1px solid var(--ink); }
 .faq summary { cursor: pointer; padding: 17px 40px 17px 0; font-size: 1.125rem; line-height: 1.35; font-weight: 500; list-style: none; position: relative; }
